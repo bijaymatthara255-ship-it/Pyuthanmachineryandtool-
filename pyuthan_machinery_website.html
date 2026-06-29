@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ne" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>प्युठान मेसिनरी एण्ड इलेक्ट्रिक सप्लायर्स | Premium Industrial Hub</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="प्युठान मेसिनरी एण्ड इलेक्ट्रिक सप्लायर्स - प्युठानमा हार्डवेयर, मेसिनरी तथा इलेक्ट्रिकल सामग्रीको भरपर्दो गन्तव्य। बाग्दुला, पुलचोक, प्युठान।">
+    <meta name="keywords" content="Pyuthan Machinery, Hardware Pyuthan, Electric Pyuthan, Bagdula, Pulchowk, Machinery Nepal">
+    
+    <!-- Google Fonts (Inter & Mukta for Nepali text) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Mukta:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Mukta', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            darkBlue: '#0A1128',
+                            navy: '#1C2541',
+                            orange: '#FF5A09',
+                            orangeHover: '#E04E00',
+                            grayLight: '#F4F5F7',
+                            grayDark: '#334155'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS for Premium Glassmorphic & Slider Effects -->
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A1128;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FF5A09;
+            border-radius: 9999px;
+            border: 2px solid #0A1128;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #E04E00;
+        }
+        
+        .glass-panel {
+            background: rgba(28, 37, 65, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 90, 9, 0.15);
+        }
+
+        .glass-header {
+            background: rgba(10, 17, 40, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .text-gradient-orange {
+            background: linear-gradient(135deg, #FF9F1C 0%, #FF5A09 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .orange-glow:hover {
+            box-shadow: 0 0 30px rgba(255, 90, 9, 0.3);
+            border-color: rgba(255, 90, 9, 0.4);
+        }
+
+        /* Slide Transition System */
+        .slide-container {
+            scroll-snap-type: y mandatory;
+            overflow-y: scroll;
+            height: 100vh;
+        }
+        .slide-section {
+            scroll-snap-align: start;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        @media (max-width: 768px) {
+            .slide-container {
+                scroll-snap-type: none;
+                overflow-y: auto;
+                height: auto;
+            }
+            .slide-section {
+                scroll-snap-align: none;
+                height: auto;
+                min-height: 100vh;
+                padding: 6rem 1rem 4rem 1rem;
+            }
+        }
+
+        /* Industrial Grid Pattern */
+        .industrial-bg {
+            background-image: radial-gradient(rgba(255, 90, 9, 0.04) 1px, transparent 1px),
+                              radial-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+    </style>
+</head>
+<body class="bg-brand-darkBlue text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-brand-orange selection:text-white">
+
+    <!-- Loader -->
+    <div id="loader" class="fixed inset-0 bg-brand-darkBlue z-[9999] flex flex-col items-center justify-center transition-all duration-750">
+        <div class="relative flex flex-col items-center">
+            <div class="w-24 h-24 rounded-full border-4 border-t-brand-orange border-r-brand-orange border-b-transparent border-l-transparent animate-spin"></div>
+            <div class="absolute w-16 h-16 top-4 rounded-full border-4 border-t-transparent border-r-transparent border-b-slate-100 border-l-slate-100 animate-spin" style="animation-direction: reverse; animation-duration: 0.8s;"></div>
+            <div class="mt-8 text-2xl font-black tracking-wide text-white flex items-center space-x-2">
+                <i class="fa-solid fa-gears text-brand-orange animate-pulse"></i>
+                <span>प्युठान मेसिनरी</span>
+            </div>
+            <span class="text-xs text-slate-400 mt-2 uppercase tracking-[0.2em]">Premium Machinery Hub</span>
+        </div>
+    </div>
+
+    <!-- Background Decoration Lights -->
+    <div class="fixed top-[-10%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-brand-orange/5 blur-[150px] pointer-events-none z-0"></div>
+    <div class="fixed bottom-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-blue-900/10 blur-[150px] pointer-events-none z-0"></div>
+    <div class="fixed inset-0 industrial-bg opacity-70 pointer-events-none z-0"></div>
+
+    <!-- Header Navigation -->
+    <header class="fixed top-0 left-0 w-full z-50 glass-header transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#slide-1" onclick="navigateToSlide(0)" class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-brand-orange rounded-lg flex items-center justify-center text-white shadow-lg">
+                    <i class="fa-solid fa-gears text-lg animate-spin" style="animation-duration: 10s;"></i>
+                </div>
+                <span class="text-lg sm:text-xl font-extrabold text-white tracking-tight">
+                    प्युठान <span class="text-brand-orange">मेसिनरी</span>
+                </span>
+            </a>
+
+            <!-- Desktop Nav Links (Mapped directly to slides) -->
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold tracking-wide">
+                <a href="#slide-1" onclick="navigateToSlide(0)" class="nav-dot-link text-brand-orange hover:text-brand-orange transition-colors">गृहपृष्ठ</a>
+                <a href="#slide-2" onclick="navigateToSlide(1)" class="nav-dot-link text-slate-300 hover:text-brand-orange transition-colors">हाम्रो बारेमा</a>
+                <a href="#slide-3" onclick="navigateToSlide(2)" class="nav-dot-link text-slate-300 hover:text-brand-orange transition-colors">प्रमुख सामग्री</a>
+                <a href="#slide-4" onclick="navigateToSlide(3)" class="nav-dot-link text-slate-300 hover:text-brand-orange transition-colors">विशेष सामग्री</a>
+                <a href="#slide-5" onclick="navigateToSlide(4)" class="nav-dot-link text-slate-300 hover:text-brand-orange transition-colors">सेवाहरू</a>
+                <a href="#slide-6" onclick="navigateToSlide(5)" class="nav-dot-link text-slate-300 hover:text-brand-orange transition-colors">विशेषता</a>
+                <a href="#slide-7" onclick="navigateToSlide(6)" class="nav-dot-link text-slate-300 hover:text-brand-orange transition-colors">मर्मत</a>
+                <a href="#slide-8" onclick="navigateToSlide(7)" class="nav-dot-link text-slate-300 hover:text-brand-orange transition-colors">प्रतिक्रिया</a>
+                <a href="#slide-9" onclick="navigateToSlide(8)" class="nav-dot-link text-slate-300 hover:text-brand-orange transition-colors">सम्पर्क</a>
+            </nav>
+
+            <div class="hidden sm:flex items-center space-x-3">
+                <a href="tel:9868126236" class="px-5 py-2.5 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold rounded-full text-sm shadow-lg shadow-brand-orange/20 transform hover:-translate-y-0.5 transition-all flex items-center space-x-2">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>९८६८१२६२३६</span>
+                </a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <button id="menu-btn" class="lg:hidden text-white hover:text-brand-orange focus:outline-none transition-colors">
+                <i class="fa-solid fa-bars-staggered text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden absolute top-20 left-0 w-full glass-panel border-b border-brand-orange/10 py-6 px-6 flex flex-col space-y-4 shadow-xl z-50">
+            <a href="#slide-1" onclick="closeMobileMenu(); navigateToSlide(0)" class="text-slate-200 hover:text-brand-orange font-semibold py-2">१. गृहपृष्ठ (Hero)</a>
+            <a href="#slide-2" onclick="closeMobileMenu(); navigateToSlide(1)" class="text-slate-200 hover:text-brand-orange font-semibold py-2">
